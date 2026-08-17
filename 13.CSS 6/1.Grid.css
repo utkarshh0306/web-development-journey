@@ -1,0 +1,25 @@
+.container{
+    width: 600px;
+    height: 300px;
+    background-color: black;
+    display: grid;
+    grid-template-rows: auto auto auto   ;
+    grid-template-columns:auto auto auto ;
+    justify-items: end;
+    align-items: end;
+
+}
+
+.item{
+    width: 100px;
+    height: 50px;
+    background-color: greenyellow;
+    border: 2px solid black;
+    text-align: center;
+}
+#one{
+    /* grid-column-start: 1;
+    grid-column-end: 4; */
+    justify-self: start;
+    align-self:  start;
+}

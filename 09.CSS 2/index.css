@@ -1,0 +1,79 @@
+/* univarsal selector */
+/* *{
+    font-family: 'Courier New', Courier, monospace;
+} */
+
+/* element selector */
+ 
+h1,
+h3{
+    color: #b92b27;
+}
+/* id selector */
+#login{
+    background-color: aliceblue;
+}
+#signup{
+    background-color: rgb(214, 8, 8);
+    color: aliceblue;
+}
+
+/* class selector */
+.upvote{
+    background-color: green;
+    color: aliceblue;
+}
+
+/* descendant selector */
+nav ul li a {
+    color: rgb(224, 16, 158);
+}
+
+/* adjaacent sibling combinator */
+p + h3 {
+    text-decoration: underline;
+}
+.upvote + button{
+   background-color: aqua;
+   color: blue;
+}
+
+/* child combinator */
+div > input{
+    background-color: coral;
+}
+
+/* attribute selector */
+input[type = "password"]{
+    color: brown;
+}
+input[type="text"]{
+    color: green;
+}
+input[type]{
+    background-color: antiquewhite;
+}
+
+/* pseudo class */
+/* hover */
+button:hover{
+    background-color: black;
+    color: aliceblue;
+}
+h3:hover{
+    text-decoration: none;
+}
+/* active */
+button:active{
+    background-color: pink;
+    color: black;
+}
+p:active{
+    font-weight: bold;
+    color: green;
+}
+/* checked */
+input[type = "radio"]:checked + label{
+    font-weight: bold;
+    color: red;
+}

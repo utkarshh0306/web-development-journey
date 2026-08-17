@@ -1,0 +1,18 @@
+#container{
+    height: 40px;
+    width: 800px;
+    border: 2px rgb(86, 197, 162) solid;
+    border-radius: 8px;
+    background-color:  pink;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+
+}
+
+div{
+    font-size: 24px;
+    width: 80px;
+    margin-left: 5px;
+}

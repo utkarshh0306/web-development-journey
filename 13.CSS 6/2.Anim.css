@@ -1,0 +1,21 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: pink;
+    animation-name: circle , font;
+    animation-duration: 4s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+}
+
+@keyframes font{
+    from{font-size: 20px;}
+    to{font-size: 50px;}
+}
+
+@keyframes circle{
+    from{border-radius: 0%;}
+    to{border-radius: 50%;}
+}

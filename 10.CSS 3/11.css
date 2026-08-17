@@ -1,0 +1,20 @@
+#outer{
+    border: 2px solid black;
+    height: 400px;
+    width: 400px;
+    background-color: aqua;
+    font-size: 40px;
+
+}
+
+#inner{
+    border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    background-color: greenyellow;
+    /* font parent dependent */
+    font-size: 1.5em;
+    /* padding in element depedent */
+    padding: 2em;
+     
+}

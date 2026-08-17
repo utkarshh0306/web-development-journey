@@ -1,0 +1,31 @@
+/* Box Model , width & height , Borders , padding property , margin porperty */
+div{
+    height: 200px;
+    width: 500px;
+    background-color: pink;
+
+    border-width: 5px;
+    border-style: solid;
+    border-color: black;
+
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+
+    margin-bottom: 30px;
+    margin-left: 50px;
+}
+/* border shorthand  , border sides , border radius*/
+h1{
+    width: 150px;
+    border: 2px dashed greenyellow;
+    border-left-color: blueviolet;
+    border-top-style: solid;
+    border-top-color: red ;
+    border-right: 3px double blue;
+    border-radius: 10px;
+    border-top-right-radius:50px ;
+    border-bottom-right-radius:50px ;
+
+    margin-left: 50px;
+}

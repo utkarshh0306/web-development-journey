@@ -1,0 +1,22 @@
+#container{
+    width: 400px;
+    height: 400px;
+    border: 2px rgb(84, 215, 174) solid ;
+    border-radius: 10px;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+}
+div{
+    width: 100px;
+    height: 100px;
+    background-color: gray;
+    border: 2px black solid ;
+    border-radius: 10px;
+    font-size: 40px;
+    text-align: center;
+
+}

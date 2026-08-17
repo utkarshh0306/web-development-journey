@@ -1,0 +1,36 @@
+/* id selector */
+#mainTopic{
+    color: blue;
+}
+/* universal selector */
+*{
+    text-align: center;
+}
+h1 ,h3{
+    font-family:cursive;
+}
+/* class selector */
+.para{
+    color: white;
+    background-color: cornflowerblue;
+}
+button{
+    background-color: purple;
+    color: azure;
+}
+/* pseudo class */
+button:hover{
+    background-color: yellow;
+    color: blue;
+}
+/* pseudo class , nth-of-type */
+p:nth-of-type(2n-1){
+    color: yellow;
+}
+/* pseudo element , ::first-letter */
+h1::first-letter{
+    color: red;
+}
+input[type="checkbox"]:checked+label{
+    color: darkgreen;
+}

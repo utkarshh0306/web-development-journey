@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="server">
+        <!-- checkbox -->
+        <input type="checkbox" name="age" id="age"  >
+        <label for="age"> I am 18+</label>
+        <!-- radio -->
+         <div>
+            <input type="radio" name="fruit" id="mango" value="mango">
+            <label for="mango">Mango</label>
+            <input type="radio" name="fruit" id="apple" value="apple">
+            <label for="apple">Apple</label>
+        </div>
+        <!-- select -->
+        <div>
+            chooes your profession
+            <select name="profession" id="profession">
+                <option>select your option</option>
+                <option value="stu">student</option>
+                <option value="dev">developer</option>
+                <option value="wor">working</option>
+            </select>
+        </div>
+        <!-- range -->
+         <div>
+            <label for="volume">select a volume</label>
+            <input type="range" name="vol" id="volume" min="0" max="100" step="25" value="0">
+         </div>
+         <div>
+            <label for="feedback">please give your feedback:</label>
+            <textarea name="feed" id="feedback" placeholder=" write here "></textarea>
+         </div>
+        <button>submit</button>
+    </form>
+</body>
+</html>

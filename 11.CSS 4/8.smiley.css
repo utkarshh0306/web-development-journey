@@ -1,0 +1,47 @@
+#face{
+    height: 400px;
+    width: 400px;
+    background-color: #E8BEAC ;
+    border-radius: 50%;
+}
+#mouth{
+    height: 75px;
+    width: 200px;
+    background-color: #a83503 ;
+    border-radius:0 0 50px 50px;
+    position: absolute;
+    top: 250px;
+    left: 100px;
+}
+#left , #right{
+    height: 65px;
+    width: 65px;
+    background-color: black;
+    border-radius: 50%;
+    display: inline-block;
+    position: absolute;
+     transition: all 0.5s ease;
+}
+#left{
+     top: 100px;
+    left: 100px;
+}
+#right{
+    top: 100px;
+    left: 250px;
+}
+
+#face:hover{
+    box-shadow: 4px 4px 10px black;
+    transition: 1s;
+}
+ 
+#left:hover {
+    width: 90px;
+    left: 87.5px;   /* 100 - (90-65)/2 */
+}
+
+#right:hover {
+    width: 90px;
+    left: 237.5px;  /* 250 - (90-65)/2 */
+}

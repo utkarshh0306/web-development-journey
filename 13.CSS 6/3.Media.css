@@ -1,0 +1,22 @@
+h1{
+    background-color: pink;
+    border: 2px solid black;
+}
+
+/* @media(width:300.36px){
+    h1{
+        background-color: aqua;
+        font-family: cursive;
+        border-radius: 10px;
+    }
+}
+@media(min-width:400px){
+    h1{
+        background-color: bisque;
+    }
+} */
+@media(min-width:200px)and(max-width:300px){
+    h1{
+        background-color: blue;
+    }
+}
